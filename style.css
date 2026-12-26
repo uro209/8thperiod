@@ -173,7 +173,7 @@ footer {
  .artworkcp {
    object-fit: contain;
    object-position: left;
-   width: fit-content; 
+   width: 70%; 
   }
 
 }
