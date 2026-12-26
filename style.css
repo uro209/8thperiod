@@ -61,6 +61,13 @@ a {
   color: #529cea;
 }
 
+
+.text {
+
+color: #98b9e0;
+font-size: 1rem;
+}
+
 a:hover {
   color: #97cfe5;
 }
@@ -164,9 +171,9 @@ footer {
   }
 
  .artworkcp {
-   width: 100%;        /* 親要素やグリッド幅に合わせる */
-   height: 240px;      /* 高さを統一 */
-   object-fit: cover;  /* 縦横比を保って中央基準で切り抜き */
+   object-fit: contain;
+   object-position: left;
+   height: 30rem;      /* 高さを統一 */
   }
 
 }
@@ -214,7 +221,3 @@ footer {
   overflow-wrap: anywhere;
 }
 
-
-.artworkcp {
- width: 70%;
-}
