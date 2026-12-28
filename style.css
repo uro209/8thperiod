@@ -149,8 +149,8 @@ footer {
 
  .artworkcp {
    object-fit: contain;
-   object-position: left;
-   height: 30rem;      /* 高さを統一 */
+   object-position: left top;
+   height: 30rem;
 
   }
 
