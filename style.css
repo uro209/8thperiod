@@ -171,8 +171,9 @@ footer {
 
 .periodic-table {
     display: grid;
-    grid-template-columns: repeat(18, 1fr);
+    grid-template-columns: repeat(18, minmax(0, 1fr));
     gap: 2px;
+    width: 100%;
     grid-template-rows: repeat(7, auto) 15px auto auto;
 }
 
@@ -204,6 +205,19 @@ footer {
  .artworkcp {
    width: 100%; 
   }
+
+  .periodic-table {
+        gap: 1px;
+        grid-template-rows: repeat(7, auto) 5px auto auto;
+    }
+
+    .element {
+        font-size: 2.5vw;
+        border-width: 0.5px;
+        min-width: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
 
 }
 
