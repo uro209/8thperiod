@@ -46,6 +46,13 @@ h3 {
   font-size: 1.2rem;
 }
 
+h4 {
+  color: #2c74c6;
+  font-size: 1.5rem;
+  background-color: #0a30587a;
+   border-bottom: solid 2px #516ab6d9;/*下線*/
+}
+
 
 li {
  color: #98b9e0;
@@ -171,7 +178,7 @@ footer {
   }
 
  .artworkcp {
-   width: 70%; 
+   width: 100%; 
   }
 
 }
