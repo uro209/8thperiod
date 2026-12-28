@@ -203,7 +203,10 @@ footer {
   }
 
  .artworkcp {
-   width: 100%; 
+   height: auto;
+   max-height: 30rem;
+   max-width: 100%;
+   width: auto;
   }
 
   .periodic-table {
