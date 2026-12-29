@@ -49,10 +49,10 @@ body::before {
   font-weight: normal;
   font-style: normal;
   font-display: swap;
-
+}
 
 .site-title {
-  font-family:"makinas4sq","sans-serif";
+  font-family:"makinas4sq", sans-serif;
   color: #1f64ef;
 }
 
