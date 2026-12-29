@@ -43,7 +43,16 @@ body::before {
 }
 
 
+@font-face {
+  font-family: "makinas4sq";
+  src: url("fonts/Makinas-4-Square.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+
+
 .site-title {
+  font-family:"makinas4sq","sans-serif";
   color: #1f64ef;
 }
 
