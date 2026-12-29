@@ -52,7 +52,6 @@ body::before {
 }
 
 .site-title {
-  font-family:"makinas4sq", sans-serif;
   color: #1f64ef;
 }
 
@@ -61,25 +60,29 @@ body::before {
 }
 
 h1 {
+  font-family:"makinas4sq", sans-serif;
   color: #267cdf;
   font-size: 2rem;
 }
 
 h2 {
+  font-family:"makinas4sq", sans-serif;
   color: #2c74c6;
   font-size: 1.5rem;
 }
 
 h3 {
+  font-family:"makinas4sq", sans-serif;
   color: #2c74c6;
   font-size: 1.2rem;
 }
 
 h4 {
+  font-family:"makinas4sq", sans-serif;
   color: #2c74c6;
   font-size: 1.5rem;
   background-color: #0a30587a;
-   border-bottom: solid 2px #516ab6d9;/*下線*/
+  border-bottom: solid 2px #516ab6d9;/*下線*/
 }
 
 
