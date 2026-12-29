@@ -38,7 +38,7 @@ body::before {
      url("image/periodictable-bk.png");
 
   background-size: cover;
-  background-position: center;
+  background-position: left;
   background-repeat: no-repeat;
 }
 
