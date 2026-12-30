@@ -1,0 +1,310 @@
+body {
+  font-family: sans-serif;
+  line-height: 1.8;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #000000;
+  max-width: 800px;
+  padding: 24px;
+  min-height: 100hv;
+
+
+}
+
+
+/* ページ全体の基本設定 */
+html {
+  min-height: 100%;
+}
+
+
+/* 画面に固定する背景レイヤー */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+    background-image:
+  linear-gradient(
+      rgba(42, 54, 186, 0.35),
+      rgba(28, 117, 144, 0.4)
+    ),
+    linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.7)
+    ),
+     url("image/periodictable-bk.png");
+
+  background-size: cover;
+  background-position: left;
+  background-repeat: no-repeat;
+}
+
+
+@font-face {
+  font-family: "makinas4sq";
+  src: url("fonts/Makinas-4-Square.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "makinas4fl";
+  src: url("fonts/Makinas-4-Flat.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+.site-title {
+  color: #1f64ef;
+}
+
+.intro {
+  font-size: 1rem;
+}
+
+h1 {
+  font-family:"makinas4sq", sans-serif;
+  color: #267cdf;
+  font-size: 2rem;
+}
+
+h2 {
+  font-family:"makinas4sq", sans-serif;
+  color: #2c74c6;
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-family:"makinas4sq", sans-serif;
+  color: #2c74c6;
+  font-size: 1.2rem;
+}
+
+h4 {
+  font-family:"makinas4sq", sans-serif;
+  color: #2c74c6;
+  font-size: 1.5rem;
+  background-color: #0a30587a;
+  border-bottom: solid 2px #516ab6d9;/*下線*/
+}
+
+
+li {
+ color: #98b9e0;
+
+}
+
+p {
+  color: #98b9e0;
+  font-size: 1rem;
+}
+
+a {
+  color: #5faaf9;
+}
+
+
+.text {
+
+color: #98b9e0;
+font-size: 1rem;
+}
+
+a:hover {
+  color: #97cfe5;
+}
+
+a:visited {
+  color: #89b0e7;
+}
+
+dl {
+ color: #98b9e0;
+ font-size: 1rem;
+}
+
+
+figcaption {
+  color:#98b9e0;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+
+footer {
+  width: 100%;
+}
+
+
+
+.music-list {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.music-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px 0;
+}
+
+
+.music-player {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+}
+
+
+.cover {
+  width: 160px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.music-info {
+  flex: 1;
+  min-width: 0;
+}
+
+
+.music-info a {
+  display: inline-block;
+  margin-top: 8px;
+  color: #8be9fd;
+}
+
+.music-info a:hover {
+  color: #ffffff;
+}
+
+
+ .artworkcp {
+   object-fit: contain;
+   object-position: left top;
+   height: 30rem;
+
+  }
+
+
+  .accordion {
+  max-width: 600px;
+  margin: 0 auto;
+  color:#98b9e0;
+}
+
+.acordiondetails {
+  color:#98b9e0;
+  font-size: 1rem;
+}
+
+
+
+
+.periodic-table {
+    display: grid;
+    grid-template-columns: repeat(18, minmax(0, 1fr));
+    gap: 2px;
+    width: 100%;
+    grid-template-rows: repeat(7, auto) 15px auto auto;
+}
+
+.element {
+    aspect-ratio: 1 / 1;
+    border: 1px solid #97cfe5;
+    background-color: #20304000;
+    color: #97cfe5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+
+@media (max-width: 480px) {
+  .music-item {
+    gap: 12px;
+  }
+
+  .cover {
+    width: 110px;
+  }
+
+ .artworkcp {
+   height: auto;
+   max-height: 30rem;
+   max-width: 100%;
+   width: auto;
+  }
+
+  .periodic-table {
+        gap: 1px;
+        grid-template-rows: repeat(7, auto) 5px auto auto;
+    }
+
+    .element {
+        font-size: 2.5vw;
+        border-width: 0.5px;
+        min-width: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+}
+
+
+.hr-sample {
+  border: none;
+  border-top: 2px solid #85cdec80;
+  margin: 20px 0;
+}
+
+
+
+.image-list {
+
+  display:flex;
+  gap: 5px;
+  justify-content: center;
+  
+
+}
+
+.image-list__item {
+
+  width: 50%
+}
+
+
+
+
+/* サンプル表示専用のフォント */
+@font-face {
+  font-family: "83-f";
+  src: url("dl/file-font/83-f.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* サンプル部分だけに適用 */
+.font-83f {
+  font-family: "83-f", sans-serif;
+  font-size: 1rem;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
