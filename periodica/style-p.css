@@ -35,17 +35,18 @@ body::before {
       rgba(0, 0, 0, 0.5),
       rgba(0, 0, 0, 0.7)
     ),
-     url("image/periodictable-bk.png");
+     url("image/nuclidechart.png");
 
   background-size: cover;
   background-position: left;
   background-repeat: no-repeat;
+  filter: blur(2px);
 }
 
 
 @font-face {
   font-family: "makinas4sq";
-  src: url("fonts/Makinas-4-Square.woff2") format("woff2");
+  src: url("../fonts/Makinas-4-Square.woff2") format("woff2");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -53,7 +54,7 @@ body::before {
 
 @font-face {
   font-family: "makinas4fl";
-  src: url("fonts/Makinas-4-Flat.woff2") format("woff2");
+  src: url("../fonts/Makinas-4-Flat.woff2") format("woff2");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
