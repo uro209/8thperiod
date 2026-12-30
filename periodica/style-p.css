@@ -38,9 +38,9 @@ body::before {
      url("image/nuclidechart.png");
 
   background-size: cover;
-  background-position: left;
+  background-position: right;
   background-repeat: no-repeat;
-  filter: blur(2px);
+  filter: blur(1.5px);
 }
 
 
